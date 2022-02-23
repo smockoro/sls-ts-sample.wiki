@@ -41,9 +41,9 @@ If you change working directory and execute commands, update setting in below.
 
 ```yaml
     - run: npm ci
-      working-directory: ./lambda ← set working-directory
+      working-directory: ./lambda # ← set working-directory
     - run: npm run build --if-present
-      working-directory: ./lambda ← set working-directory
+      working-directory: ./lambda # ← set working-directory
 ```
 
 #### Reference
