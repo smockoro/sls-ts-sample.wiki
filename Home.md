@@ -1,3 +1,16 @@
-memorandum...
+# Table of contents
+- Installation
+- Architecture memo
+- Memorandum(In sidebar)
+  - [[Github Actions|Github Actions]]
+  - [[Terraform|Terraform]]
+  - [[Serverless Framework|Serverless Framework]]
+  - [[Typescript|Tyepscript]]
 
-- [[Github Actions|Github Actions]]
+# Installation
+
+TBD...
+
+# Architecture memo
+
+TBD...
