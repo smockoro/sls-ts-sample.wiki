@@ -1,4 +1,4 @@
-# Use `actions/setup-node` in subdirectory
+# Use [`actions/setup-node`](https://github.com/actions/setup-node) in subdirectory
 
 By default, `actions/setup-node` expects `pakcages.json` etc. to exist in the root directory.
 
