@@ -1,7 +1,7 @@
 # Table of contents
 - Installation
 - Architecture memo
-- Memorandum(In sidebar)
+- Memorandum (In sidebar)
   - [[Github Actions|Github Actions]]
   - [[Terraform|Terraform]]
   - [[Serverless Framework|Serverless Framework]]
